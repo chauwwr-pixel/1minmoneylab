@@ -110,8 +110,14 @@ details summary::-webkit-details-marker{display:none}
 details summary:before{content:"Q. ";color:var(--green);font-weight:800}
 details[open] summary{margin-bottom:8px}
 details p{margin:0;font-size:13px;color:#b9c7de}
-.adslot{border:1px dashed var(--line);border-radius:12px;padding:14px;text-align:center;color:var(--muted2);font-size:11.5px;margin:18px 0;background:rgba(255,255,255,.012)}
-.affslot{border:1px dashed rgba(96,165,250,.35);border-radius:12px;padding:12px;text-align:center;color:#8fb4e8;font-size:11.5px;margin:18px 0;background:rgba(96,165,250,.06)}
+.affcard{background:linear-gradient(135deg,rgba(245,158,11,.10),rgba(20,31,54,.92) 58%,rgba(34,197,94,.08));border:1px solid rgba(245,158,11,.30);border-radius:var(--radius);padding:18px;margin:24px 0;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.affcard .tag{display:inline-block;font-size:11px;font-weight:700;color:#fde68a;background:rgba(245,158,11,.14);border:1px solid rgba(245,158,11,.35);border-radius:999px;padding:3px 10px;margin-bottom:8px;letter-spacing:.02em}
+.affcard h2{font-size:17px;margin:0 0 6px}
+.affcard .desc{font-size:13px;color:#c8d6ee;margin:0 0 12px}
+.affcard a.affbtn{display:inline-block;background:var(--green);color:#04220f;text-decoration:none;font-weight:700;font-size:13.5px;padding:11px 16px;border-radius:10px}
+.affcard a.affbtn:hover{filter:brightness(1.06)}
+.affcard a.affbtn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.affcard .disc{font-size:11.5px;color:var(--muted2);margin:14px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
 .upsell{background:linear-gradient(135deg,rgba(96,165,250,.12),rgba(167,139,250,.07));border:1px solid rgba(96,165,250,.35);border-radius:var(--radius);padding:18px;margin:24px 0}
 .upsell .t{font-size:12px;color:#a9c7f8;margin-bottom:6px;font-weight:700;letter-spacing:.02em}
 .upsell h2{font-size:17px;margin:0 0 8px}
@@ -132,7 +138,7 @@ footer a{color:var(--muted)}
   <p class="sub">배당금·적금 이자의 세후 수령액과 월 현금흐름을 계산합니다. 일반 계좌와 ISA, 2027년 시행 예정인 생산적금융 ISA를 나란히 놓고 차이를 확인하세요.</p>
 </header>
 
-<div class="adslot" id="adTop">광고 영역 (애드센스 상단 광고 삽입 위치)</div>
+<!-- adTop: 애드센스 승인 후 상단 광고 코드 삽입 -->
 
 <!-- ============ 1. 배당 계산 ============ -->
 <section class="card" aria-labelledby="h-div">
@@ -347,7 +353,7 @@ footer a{color:var(--muted)}
   <div id="shareMsg" role="status" aria-live="polite"></div>
 </section>
 
-<div class="adslot" id="adMid">광고 영역 (본문 중간 광고 삽입 위치)</div>
+<!-- adMid: 애드센스 승인 후 본문 중간 광고 코드 삽입 -->
 
 <!-- ============ 콘텐츠 ============ -->
 <section class="content">
@@ -393,19 +399,26 @@ footer a{color:var(--muted)}
     <div class="t">함께 쓰면 좋은 것</div>
     <h2>2027 올인원 자산관리·배당·가계부 키트</h2>
     <p>이 계산기로 숫자를 확인했다면, 다음은 기록할 차례입니다. 월급·고정지출·배당·자산을 한 파일에서 관리하는 엑셀 6시트 + 노션 템플릿입니다.</p>
-    <a href="#" id="upsellLink" rel="sponsored nofollow">자세히 보기 →</a>
+    <a href="https://kmong.com/@%EA%B7%B8%EB%A6%AC%EB%93%9C%EB%9E%A9%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4" id="upsellLink" target="_blank" rel="noopener noreferrer sponsored nofollow">크몽 스튜디오에서 보기 →</a>
   </div>
 </section>
 
-<div class="adslot" id="adBottom">광고 영역 (하단 광고 삽입 위치)</div>
+<!-- adBottom: 애드센스 승인 후 하단 광고 코드 삽입 -->
 
-<div class="affslot" id="affBottom">제휴 링크 자리 (하단) — 쿠팡파트너스 등 · 대가성 문구 유지</div>
+<!-- ============ 제휴 추천 (쿠팡 파트너스) ============ -->
+<aside class="affcard" id="affBottom" aria-labelledby="affTitle">
+  <span class="tag">제휴 추천 · 쿠팡 파트너스</span>
+  <h2 id="affTitle">카페 대신 홈카페 — 원두 1kg 골라보기</h2>
+  <p class="desc">1분 머니랩 EP.05 ‘카페 대신 홈카페로 아껴 배당 투자하기’ 편에서 다룬 홈카페 이야기입니다. 커피값을 아끼고, 아낀 돈은 배당 투자로 이어 가 보세요.</p>
+  <a class="affbtn" href="https://link.coupang.com/a/jxHwFMi89k" target="_blank" rel="noopener noreferrer sponsored nofollow">쿠팡에서 원두 1kg 보러 가기 →</a>
+  <p class="disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</aside>
 
 <footer>
-  <p><b>개인정보</b> · 이 페이지의 모든 계산은 이용자의 브라우저에서만 이루어지며, 입력값은 서버로 전송·저장되지 않습니다. 광고·제휴 링크를 통해 제3자(광고 사업자)가 쿠키를 사용할 수 있습니다.</p>
+  <p id="privacy"><b>개인정보</b> · 이 페이지의 모든 계산은 이용자의 브라우저에서만 이루어지며, 입력값은 서버로 전송·저장되지 않습니다. 광고·제휴 링크를 통해 제3자(광고 사업자)가 쿠키를 사용할 수 있습니다.</p>
   <p><b>면책</b> · 본 계산기는 2026년 12월 기준 공개된 세법·금융제도를 바탕으로 한 참고 도구입니다. 세법 개정, 금융사 약관, 개인 소득 조건에 따라 결과가 달라질 수 있으며, 세무·투자 자문이 아닙니다.</p>
-  <p><b>제휴 고지</b> · 이 페이지의 일부 링크는 제휴 프로그램을 통해 수수료를 받을 수 있습니다. <span id="affNote">(제휴 링크 삽입 시 고지 문구 유지)</span></p>
-  <p>© 2026 그리드랩 (GridLab) · <a href="#" id="privacyLink">개인정보처리방침</a></p>
+  <p><b>제휴 고지</b> · 이 페이지의 일부 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
+  <p>© 2026 그리드랩 (GridLab) · <a href="#privacy" id="privacyLink">개인정보처리방침</a></p>
 </footer>
 
 </div>
